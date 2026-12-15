@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OfficialSync//Synthetic Demo Fixture//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:asn-2026-0001@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20260103T230000Z
+DTEND:20260104T020000Z
+SUMMARY:Polk State @ Hillsborough Community College
+LOCATION:Hillsborough Community College home baseball venue (illustrative)\
+ , Tampa\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0001\nOrganization: O
+ RG-005\nCompetition: JUCO\nEngagement: ENG-2026-0001\nGame: 1/1\nStaging s
+ tatus: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
