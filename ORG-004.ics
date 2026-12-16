@@ -1,0 +1,271 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OfficialSync//Synthetic Demo Fixture//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:asn-2026-0005@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20260201T180000Z
+DTEND:20260201T210000Z
+SUMMARY:Southeastern @ Tampa
+LOCATION:Tampa home baseball venue (illustrative)\, Tampa\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0005\nOrganization: O
+ RG-004\nCompetition: Sunshine State\nEngagement: ENG-2026-0005\nGame: 1/1\
+ nStaging status: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0009@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20260209T230000Z
+DTEND:20260210T020000Z
+SUMMARY:Saint Leo @ Southeastern
+LOCATION:Southeastern home baseball venue (illustrative)\, Lakeland\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0009\nOrganization: O
+ RG-004\nCompetition: Sun Conference\nEngagement: ENG-2026-0009\nGame: 1/1\
+ nStaging status: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0032@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20260310T220000Z
+DTEND:20260311T010000Z
+SUMMARY:Tampa @ Eckerd
+LOCATION:Eckerd home baseball venue (illustrative)\, St. Petersburg\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0032\nOrganization: O
+ RG-004\nCompetition: Sunshine State\nEngagement: ENG-2026-0026\nGame: 1/1\
+ nStaging status: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0044@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20260324T220000Z
+DTEND:20260325T010000Z
+SUMMARY:Florida Southern @ Saint Leo
+LOCATION:Saint Leo home baseball venue (illustrative)\, Saint Leo\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0044\nOrganization: O
+ RG-004\nCompetition: Sunshine State\nEngagement: ENG-2026-0038\nGame: 1/1\
+ nStaging status: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0058@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20260410T220000Z
+DTEND:20260411T010000Z
+SUMMARY:Warner @ Webber International
+LOCATION:Webber International home baseball venue (illustrative)\, Babson P
+ ark\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0058\nOrganization: O
+ RG-004\nCompetition: Sun Conference\nEngagement: ENG-2026-0048\nGame: 1/1\
+ nStaging status: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0075@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20260429T220000Z
+DTEND:20260430T010000Z
+SUMMARY:Webber International @ Warner
+LOCATION:Warner home baseball venue (illustrative)\, Lake Wales\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0075\nOrganization: O
+ RG-004\nCompetition: Sun Conference\nEngagement: ENG-2026-0061\nGame: 1/1\
+ nStaging status: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0100@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20260617T220000Z
+DTEND:20260618T010000Z
+SUMMARY:Saint Leo @ Eckerd
+LOCATION:Eckerd home baseball venue (illustrative)\, St. Petersburg\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0100\nOrganization: O
+ RG-004\nCompetition: Sunshine State\nEngagement: ENG-2026-0076\nGame: 1/1\
+ nStaging status: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0101@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20260921T220000Z
+DTEND:20260922T010000Z
+SUMMARY:Webber International @ Southeastern
+LOCATION:Southeastern home baseball venue (illustrative)\, Lakeland\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0101\nOrganization: O
+ RG-004\nCompetition: Sun Conference\nEngagement: ENG-2026-0077\nGame: 1/1\
+ nStaging status: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0102@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20260923T220000Z
+DTEND:20260924T010000Z
+SUMMARY:Keiser @ Webber International
+LOCATION:Webber International home baseball venue (illustrative)\, Babson P
+ ark\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0102\nOrganization: O
+ RG-004\nCompetition: Sun Conference\nEngagement: ENG-2026-0078\nGame: 1/1\
+ nStaging status: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0104@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20261012T220000Z
+DTEND:20261013T010000Z
+SUMMARY:Southeastern @ Warner
+LOCATION:Warner home baseball venue (illustrative)\, Lake Wales\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0104\nOrganization: O
+ RG-004\nCompetition: Sun Conference\nEngagement: ENG-2026-0080\nGame: 1/1\
+ nStaging status: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0106@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20261020T220000Z
+DTEND:20261021T010000Z
+SUMMARY:Tampa @ Florida Southern
+LOCATION:Florida Southern home baseball venue (illustrative)\, Lakeland\, F
+ L
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0106\nOrganization: O
+ RG-004\nCompetition: Sunshine State\nEngagement: ENG-2026-0082\nGame: 1/1\
+ nStaging status: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0108@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20261030T220000Z
+DTEND:20261031T010000Z
+SUMMARY:Southeastern @ Webber International
+LOCATION:Webber International home baseball venue (illustrative)\, Babson P
+ ark\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0108\nOrganization: O
+ RG-004\nCompetition: Sun Conference\nEngagement: ENG-2026-0084\nGame: 1/1\
+ nStaging status: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0109@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20261106T230000Z
+DTEND:20261107T020000Z
+SUMMARY:Keiser @ Webber International
+LOCATION:Webber International home baseball venue (illustrative)\, Babson P
+ ark\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0109\nOrganization: O
+ RG-004\nCompetition: Sun Conference\nEngagement: ENG-2026-0085\nGame: 1/1\
+ nStaging status: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0112@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20261112T230000Z
+DTEND:20261113T020000Z
+SUMMARY:Saint Leo @ Florida Southern
+LOCATION:Florida Southern home baseball venue (illustrative)\, Lakeland\, F
+ L
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0112\nOrganization: O
+ RG-004\nCompetition: Sunshine State\nEngagement: ENG-2026-0088\nGame: 1/1\
+ nStaging status: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2027-0009@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20270217T230000Z
+DTEND:20270218T020000Z
+SUMMARY:Saint Leo @ Warner
+LOCATION:Warner home baseball venue (illustrative)\, Lake Wales\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2027-0009\nOrganization: O
+ RG-004\nCompetition: Sun Conference\nEngagement: ENG-2027-0009\nGame: 1/1\
+ nStaging status: Accepted
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2027-0011@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20270222T230000Z
+DTEND:20270223T020000Z
+SUMMARY:Southeastern @ Eckerd
+LOCATION:Eckerd home baseball venue (illustrative)\, St. Petersburg\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2027-0011\nOrganization: O
+ RG-004\nCompetition: Sunshine State\nEngagement: ENG-2027-0011\nGame: 1/1\
+ nStaging status: Pending review
+STATUS:TENTATIVE
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2027-0016@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20270301T230000Z
+DTEND:20270302T020000Z
+SUMMARY:Southeastern @ Warner
+LOCATION:Warner home baseball venue (illustrative)\, Lake Wales\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2027-0016\nOrganization: O
+ RG-004\nCompetition: Sun Conference\nEngagement: ENG-2027-0014\nGame: 1/1\
+ nStaging status: Accepted
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2027-0036@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20270330T220000Z
+DTEND:20270331T010000Z
+SUMMARY:Tampa @ Saint Leo
+LOCATION:Saint Leo home baseball venue (illustrative)\, Saint Leo\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2027-0036\nOrganization: O
+ RG-004\nCompetition: Sunshine State\nEngagement: ENG-2027-0028\nGame: 1/1\
+ nStaging status: Accepted
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2027-0047@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20270417T170000Z
+DTEND:20270417T200000Z
+SUMMARY:Saint Leo @ Eckerd
+LOCATION:Eckerd home baseball venue (illustrative)\, St. Petersburg\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2027-0047\nOrganization: O
+ RG-004\nCompetition: Sunshine State\nEngagement: ENG-2027-0035\nGame: 1/1\
+ nStaging status: Accepted
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2027-0051@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20270420T220000Z
+DTEND:20270421T010000Z
+SUMMARY:Webber International @ Warner
+LOCATION:Warner home baseball venue (illustrative)\, Lake Wales\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2027-0051\nOrganization: O
+ RG-004\nCompetition: Sun Conference\nEngagement: ENG-2027-0039\nGame: 1/1\
+ nStaging status: Accepted
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

@@ -16,4 +16,101 @@ DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0001\nOrganization: O
 STATUS:CONFIRMED
 SEQUENCE:0
 END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0010@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20260211T230000Z
+DTEND:20260212T020000Z
+SUMMARY:Hillsborough Community College @ St. Petersburg College
+LOCATION:St. Petersburg College home baseball venue (illustrative)\, St. Pe
+ tersburg\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0010\nOrganization: O
+ RG-005\nCompetition: JUCO\nEngagement: ENG-2026-0010\nGame: 1/1\nStaging s
+ tatus: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0043@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20260323T220000Z
+DTEND:20260324T010000Z
+SUMMARY:Polk State @ Hillsborough Community College
+LOCATION:Hillsborough Community College home baseball venue (illustrative)\
+ , Tampa\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0043\nOrganization: O
+ RG-005\nCompetition: JUCO\nEngagement: ENG-2026-0037\nGame: 1/1\nStaging s
+ tatus: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0052@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20260402T220000Z
+DTEND:20260403T010000Z
+SUMMARY:Polk State @ Hillsborough Community College
+LOCATION:Hillsborough Community College home baseball venue (illustrative)\
+ , Tampa\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0052\nOrganization: O
+ RG-005\nCompetition: JUCO\nEngagement: ENG-2026-0044\nGame: 1/1\nStaging s
+ tatus: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0062@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20260415T220000Z
+DTEND:20260416T010000Z
+SUMMARY:St. Petersburg College @ Hillsborough Community College
+LOCATION:Hillsborough Community College home baseball venue (illustrative)\
+ , Tampa\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0062\nOrganization: O
+ RG-005\nCompetition: JUCO\nEngagement: ENG-2026-0052\nGame: 1/1\nStaging s
+ tatus: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2026-0110@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20261108T180000Z
+DTEND:20261108T210000Z
+SUMMARY:Hillsborough Community College @ St. Petersburg College
+LOCATION:St. Petersburg College home baseball venue (illustrative)\, St. Pe
+ tersburg\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2026-0110\nOrganization: O
+ RG-005\nCompetition: JUCO\nEngagement: ENG-2026-0086\nGame: 1/1\nStaging s
+ tatus: Completed
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2027-0049@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20270419T220000Z
+DTEND:20270420T010000Z
+SUMMARY:Hillsborough Community College @ Polk State
+LOCATION:Polk State home baseball venue (illustrative)\, Winter Haven\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2027-0049\nOrganization: O
+ RG-005\nCompetition: JUCO\nEngagement: ENG-2027-0037\nGame: 1/1\nStaging s
+ tatus: Accepted
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asn-2027-0055@officialsync-demo.invalid
+DTSTAMP:20261211T180000Z
+DTSTART:20270430T220000Z
+DTEND:20270501T010000Z
+SUMMARY:Polk State @ Hillsborough Community College
+LOCATION:Hillsborough Community College home baseball venue (illustrative)\
+ , Tampa\, FL
+DESCRIPTION:SYNTHETIC DEMO ONLY\nAssignment: ASN-2027-0055\nOrganization: O
+ RG-005\nCompetition: JUCO\nEngagement: ENG-2027-0043\nGame: 1/1\nStaging s
+ tatus: Pending review
+STATUS:TENTATIVE
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR
